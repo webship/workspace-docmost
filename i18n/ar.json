@@ -1,0 +1,13 @@
+{
+  "--install --add-users` from a sites folder (dev, test, sandboxes, demos):": "--install --add-users` من مجلد مواقع (dev وtest وsandboxes وdemos):",
+  ".ddev.site to the app (the official docmost/docmost image, the community edition with no licence key and telemetry off, with its PostgreSQL and Redis), each container capped at 1 GB.": ".ddev.site إلى التطبيق (الصورة الرسمية docmost/docmost، إصدار المجتمع بلا مفتاح ترخيص ومع إيقاف القياس عن بُعد، مع PostgreSQL وRedis الخاصين به)، وكل حاوية محدودة بـ 1 غيغابايت.",
+  "` queries its database,": "` يستعلم من قاعدة بياناته،",
+  "` says what the app is; `--sql": "` يعرض ما هو التطبيق؛ `--sql",
+  "` sets up webship-js with the Docmost step pack; `--run` runs the suite.": "` يُعدّ webship-js مع حزمة خطوات Docmost؛ و`--run` يشغّل مجموعة الاختبارات.",
+  "`bash cmd-docmost-project.sh": "`bash cmd-docmost-project.sh",
+  "`bash cmd-tools-docmost-cli.sh": "`bash cmd-tools-docmost-cli.sh",
+  "`bash cmd-tools-testing.sh": "`bash cmd-tools-testing.sh",
+  "a DDEV project of type php with no database container of DDEV's, whose nginx sends https://": "مشروع DDEV من نوع php بلا حاوية قاعدة بيانات من DDEV، يرسل nginx فيه https://",
+  "Docmost": "Docmost",
+  "A builder for Docmost wikis (the community edition, the test content of its step pack, the default accounts), and their tools": "منشئ لمواقع الويكي Docmost (إصدار المجتمع، ومحتوى الاختبار لحزمة خطواتها، والحسابات الافتراضية)، وأدواتها"
+}

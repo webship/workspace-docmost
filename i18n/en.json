@@ -1,0 +1,11 @@
+[
+  "--install --add-users` from a sites folder (dev, test, sandboxes, demos):",
+  ".ddev.site to the app (the official docmost/docmost image, the community edition with no licence key and telemetry off, with its PostgreSQL and Redis), each container capped at 1 GB.",
+  "` queries its database,",
+  "` says what the app is; `--sql",
+  "` sets up webship-js with the Docmost step pack; `--run` runs the suite.",
+  "`bash cmd-docmost-project.sh",
+  "`bash cmd-tools-docmost-cli.sh",
+  "`bash cmd-tools-testing.sh",
+  "a DDEV project of type php with no database container of DDEV's, whose nginx sends https://"
+]
